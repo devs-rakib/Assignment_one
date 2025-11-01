@@ -1,0 +1,823 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --main-primary: #06C167;
+    --main-secondary: #F3FCF7;
+    --text-dark: #1D1D1F;
+    --white: #FFFFFF;
+    --font-family-inter: "Inter", sans-serif;
+}
+
+
+/*=======================================================================
+[01] Typography
+=========================================================================*/
+  
+  html {
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    overflow-x: hidden;
+    font-family: var(--font-family-inter); 
+}
+  
+  * {
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    outline: none;
+    -moz-osx-font-smoothing: grayscale;
+    /* Firefox */
+    -webkit-font-smoothing: antialiased;
+    /* WebKit  */ 
+}
+  
+body {
+    margin: 0;
+    font-family: var(--font-family-inter); 
+    background-color: var(--white);
+    font-size: 1.2rem;
+    color: var(--text-dark);
+}
+
+ h1 {
+    font-size: 75px;
+    line-height: 86px;
+    font-weight: 600;
+ }
+  
+ h2 {
+    font-size: 60px;
+    line-height: 72px;
+    font-weight: 500; 
+}
+  
+ h3 {
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 100%;
+ }
+  
+ h4 {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 32px;  
+ }
+ h5 {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 100%;
+}
+  
+  h6 {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 100%;
+ }
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-family-inter)
+}
+
+a, p, button, input, optgroup, select, textarea {
+    font-family: var(--font-family-inter);
+}
+
+/*=======================================================================
+[02] General
+=========================================================================*/
+
+#wrapper {
+  overflow: hidden;
+}
+
+li,
+ol,
+small,
+span,
+strong,
+a,
+p {
+    font-family: var(--font-family-inter);
+    
+}
+/* a,
+a:hover {
+  color: var(--text-dark);
+} */
+img {
+    max-width: 100%; 
+}
+ol, li {
+    list-style: none;
+ }
+
+  a,
+  a:hover,
+  a:focus,
+  a:active {
+    text-decoration: none;
+    outline: none;
+}
+p,
+ul {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+p{
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px; 
+  -webkit-transition: all 0.5s ease-out;
+  -moz-transition: all 0.5s ease-out;
+  -ms-transition: all 0.5s ease-out;
+  -o-transition: all 0.5s ease-out;
+  transition: all 0.5s ease-out;
+}
+ol, ul {
+  padding-left: 0;
+}
+li{
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 100%;
+  text-transform: capitalize;
+}
+
+*, ::after, ::before {
+    box-sizing: border-box;
+}
+
+/*input and button type focus outline disable*/
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="url"]:focus,
+input[type="password"]:focus,
+input[type="search"]:focus,
+input[type="tel"]:focus,
+input[type="number"]:focus,
+input[type="button"]:focus,
+input[type="reset"]:focus,
+input[type="submit"]:focus,
+input:focus,
+textarea:focus,
+select:focus {
+  -webkit-box-shadow: none;
+  box-shadow: none;
+ }
+
+ .section-space {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  .container {
+    width: 100%;
+    margin: auto;
+  }
+  .d-flex {
+    display: flex !important;
+  }
+  .justify-content-between {
+    justify-content: space-between !important; 
+  }
+  .align-items-center {
+    align-items: center !important;
+  }
+
+    .btn-fill {
+    font-style: normal;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100%;
+    color: var(--white);
+    background: var(--main-primary);
+    padding: 16px 32px;
+    border-radius: 0px;
+    border: none;
+    display: inline-block;
+    overflow: hidden;
+    -webkit-transition: all 0.5s ease-out;
+    -moz-transition: all 0.5s ease-out;
+    -ms-transition: all 0.5s ease-out;
+    -o-transition: all 0.5s ease-out;
+    transition: all 0.5s ease-out;
+  }
+  .btn-fill i {
+    margin-left: 8px;
+    color: var(--white);
+  }
+  .btn-fill:hover {
+    background: #E6F9F0;
+    color: var(--main-primary);
+    border: 1px solid var(--main-primary);
+  } 
+  .btn-fill:hover i{
+    color: var(--main-primary);
+  }
+
+  .mb-10 {
+    margin-bottom: 10px !important;
+  }
+  .mb-16 {
+    margin-bottom: 16px !important;
+  }
+  .mb-20 {
+    margin-bottom: 20px !important;
+  }
+  .mb-30 {
+    margin-bottom: 30px !important;
+  }
+  .mb-40 {
+    margin-bottom: 40px !important;
+  }
+
+  .mt-10 {
+    margin-top: 10px !important;
+  }
+  .mt-16 {
+    margin-top: 16px !important;
+  }
+  .mt-20 {
+    margin-top: 20px !important;
+  }
+  .mt-30 {
+    margin-top: 30px !important;
+  }
+  .mt-40 {
+    margin-top: 40px !important;
+  }
+
+  .position-relative {
+    position: relative !important;
+  }
+  /*=======================================================================
+[02] Header Area Start Hear
+=========================================================================*/
+header {
+    width: 100%;
+    background: var(--main-secondary);
+    z-index: 999;
+}
+header.scrolled {
+  background-color: var(--main-secondary);
+}
+.header-fixed {
+    height: 100px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    top: 0;
+    z-index: 100;
+    position: fixed;
+    -webkit-transition: all 0.5s 
+ease-out;
+    -moz-transition: all 0.5s ease-out;
+    -ms-transition: all 0.5s ease-out;
+    -o-transition: all 0.5s ease-out;
+    transition: all 0.5s 
+ease-out;
+}
+  .logo-area {
+    line-height: normal;
+  }
+  .menu-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+  }
+  nav ul {
+    display: flex;
+    gap: 22px;
+  }
+  nav ul li {
+    display: inline-block;
+    position: relative;
+  }
+  nav ul li a {
+    padding-right: 27px;
+    display: block;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 40px;
+    color: var(--text-dark);
+    position: relative;
+  
+    text-transform: capitalize;
+    -webkit-transition: all 1s ease-out;
+    -moz-transition: all 1s ease-out;
+    -ms-transition: all 1s ease-out;
+    -o-transition: all 1s ease-out;
+    transition: all 1s ease-out;
+  }
+
+  nav ul li a:hover {
+    color: var(--main-primary);
+  }
+
+  .header .main-menu-area{
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+  }
+  .hamburger div{
+    width: 30px;
+    height:3px;
+    background: var(--text-dark);
+    margin: 5px;
+    transition: all 0.3s ease;
+  }
+  .hamburger{
+    display: none;
+  }
+  #dropdown .fa-x{
+    display: none;
+  }
+
+/*=======================================================================
+[02] Hero Area Start Hear
+=========================================================================*/
+.hero {
+  margin-top: 100px;
+    width: 100%;
+    background: var(--main-secondary);
+    max-height: 590px;
+}
+.hero-content-left {
+  margin-top: 40px;
+}
+.hero-content-left .entry-content {
+  /* display: flex;
+  justify-self: start;
+  flex-direction: column;
+  align-items: center; */
+}
+.hero-content-img {
+  position: relative;
+}
+.hero-content-right::after {
+  content: '';
+  width: 150px;
+  height: 150px;
+  background: url(../Images/Polcadot.png);
+  display: block;
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+
+}
+.hero-content-img::after {
+  content: '';
+  width: 230px;
+  height: 60px;
+  background: url(../Images/Ratings.png);
+  display: block;
+  position: absolute;
+  left: -100px;
+  bottom: 50%;
+  background-repeat: no-repeat;
+}
+.hero-content-img::before {
+  content: '';
+  width: 230px;
+  height: 60px;
+  background: url(../Images/Good-Quality-Product.png);
+  display: block;
+  position: absolute;
+  right: -100px;
+  bottom: 50%;
+  background-repeat: no-repeat;
+}
+/*=======================================================================
+[02] Hero Area End Hear
+=========================================================================*/
+
+/*=======================================================================
+[02] Company Area Start Hear
+=========================================================================*/
+.company {
+  width: 100%;
+  background: var(--white);
+  margin-top: 45px;
+}
+
+/*=======================================================================
+[02] Service Area Start Hear
+=========================================================================*/
+.service-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  border-top: 1px solid #e0e0e0;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 50px 0;
+}
+.service-item {
+  display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 20px;
+}
+.service-item .service-img {
+    width: 60px;
+    height: 60px;
+    background: var(--main-secondary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 2px 3px;
+}
+.service-item .service-details  h5, p{
+  color: var(--text-dark);
+}
+.service-item .service-details p{
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 75%;
+}
+/*=======================================================================
+[02] healthy Area Start Hear
+=========================================================================*/
+.healthy-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* gap: 60px; */
+}
+.healthy-content-left {
+  flex: 0 0 50%;
+}
+.healthy-content-right {
+  flex: 0 0 50%;
+}
+.healthy-entry-content .healthy-entry-title::after {
+  content: '';
+  width: 120px;
+  height: 120px;
+  background: url(../Images/Polcadot.png);
+  display: block;
+  position: absolute;
+  bottom: -20px;
+  left: -50px;
+  z-index: -1;
+
+}
+.healthy-entry-content ul li i {
+  color: var(--main-primary);
+  margin-right: 10px;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.sold-item {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 40px;
+}
+.sold-item .sold-list {
+  text-align: center;
+}
+.sold-item .sold-list strong 
+  {
+    font-size: 40px;
+    line-height: 52px;
+    font-weight: 600;
+    color: var(--main-primary);
+}
+@media only screen and (max-width: 767px) {
+  .healthy-wrapper {
+    flex-direction: column;
+  
+ }
+ .healthy-wrapper-two {
+    flex-direction: column-reverse;
+  
+ }
+  .healthy-content-right,
+  .healthy-content-left {
+    flex: 0 0 100%;
+  }
+ .healthy-content-left {
+  margin-bottom: 20px;
+ }
+}
+/*=======================================================================
+[02] Foods Area Start Hear 
+=========================================================================*/
+.section-title {
+  text-align: center;
+}
+.foods-wrapper .food-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.food-item .food-list {
+  background-color: #F3FCF7;
+
+}
+.food-item .food-list .food-img {
+  width: 300px;
+  height: 300px;
+  overflow: hidden;
+}
+.food-item .food-list .food-img img {
+  object-fit: none;
+}
+.food-item .food-list .food-description .btn-fill{
+  background-color: #E6F9F0;
+  color: var(--text-dark);
+  cursor: pointer;
+}
+.food-item .food-list .food-description .btn-fill i {
+  color: var(--text-dark);
+  transition: all 0.5s ease;
+}
+.food-item .food-list .food-description .btn-fill:hover {
+  background-color: var(--main-primary);
+  color: var(--white);
+  border: none;
+}
+.food-item .food-list .food-description .btn-fill:hover i{
+  color: var(--white);
+}
+.food-item .food-list .food-description{
+  padding: 42px 30px;
+}
+.food-item .food-list .food-description p{
+  opacity: 75%;
+}
+
+
+/*=======================================================================
+[02] Products Area Start Hear 
+=========================================================================*/
+.products-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.products-item .products-list {
+  padding: 20px;
+  border: 1px solid #E0E0E0;
+  text-align: center;
+}
+.products-item .products-list .products-description h5 {
+  font-size: 20px;
+  line-height: 26px;
+}
+.products-item .products-list .products-description p span {
+  color: #E0E0E0;
+  margin-right: 5px;
+}
+.products-item .products-list .products-description p {
+  color: var(--main-primary);
+  font-size: 20px;
+}
+.products-item .products-list .products-description .btn-fill{
+  background-color: white;
+  border: 2px solid var(--main-primary);
+  color: var(--text-dark);
+  transition: all 0.5s ease; 
+}
+.products-item .products-list .products-description .btn-fill:hover {
+  background-color: var(--main-primary);
+  color: var(--white);
+}
+.products-item .products-list .products-description .btn-fill i {
+  color: var(--text-dark);
+  transition: all 0.5s ease;
+}
+.products-item .products-list .products-description .btn-fill:hover i {
+  color: var(--white);
+}
+.products-item .products-list .products-description .products-rating  i {
+  color: var(--main-primary);
+}
+/*=======================================================================
+[02] BG Area Start Hear 
+=========================================================================*/
+.bg-wraper {
+  background-image: url(../Images/BG.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  background-attachment: fixed;
+
+}
+.bg-wraper h2 {
+  color: var(--white);
+}
+/*=======================================================================
+[02] Footer Area Start Hear 
+=========================================================================*/
+.footer-wrapper .footer-left {
+  flex-basis: 30%;
+}
+.footer-wrapper .footer-left .social-icon {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 20px;
+}
+.footer-wrapper .footer-left .social-icon a i {
+  color: var(--text-dark);
+  font-size: 20px;
+  transition: all 0.5s ease;
+}
+.footer-wrapper .footer-right {
+  flex-basis: 60%;
+}
+.footer-wrapper .footer-right .footer-nav-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.footer-nav-menu .footer-nav-item ul .nav-list-title {
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--text-dark);
+}
+.footer-nav-menu .footer-nav-item ul li {
+  margin-bottom: 10px;
+  color: var(--text-dark);
+}
+.footer-nav-menu .footer-nav-item ul li a {
+  color: var(--text-dark);
+  transition: all 0.5s ease;
+}
+.footer-nav-menu .footer-nav-item ul li a:hover {
+  color: var(--main-primary);
+}
+.contact input {
+  padding: 16px;
+  background: var(--main-secondary);
+  border: none;
+}
+.contact .btn-fill:hover {
+  border: none;
+}
+/*=======================================================================
+[02] Responsive Area Start Hear 
+=========================================================================*/
+/* #dropdown.open{
+  display: none;
+} */
+ .open {
+    display: block;
+  }
+
+@media only screen and (max-width: 1024px) {
+  .container {
+    max-width: 1024px;
+    padding: 0 20px;
+  }
+  h2 {
+    font-size: 40px;
+    line-height: 62px;
+  }
+  h1 {
+    font-size: 55px;
+    line-height: 66px;
+    font-weight: 600;
+  }
+    .section-space {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+  #dropdown.open {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+    cursor: pointer;
+  }
+  nav {
+        position: fixed;
+        z-index: 3;
+    
+  }
+  nav ul {
+        position: fixed;
+        background: var(--white);
+        height: 100vh;
+        width: 30%;
+        top: 0;
+        right: 0;
+        padding: 50px 20px;
+        flex-direction: column;
+        pointer-events: none;
+        margin-top: 0px;
+        align-items: center;
+        gap: 20px;
+  }
+  #dropdown .fa-x {
+    display: block;
+    position: absolute;
+    top: -14px;
+    right: -60px;
+    font-size: 24px;
+    cursor: pointer;
+  }
+  .hero-content-left {
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero {
+    max-height: none;
+  }
+  .hero-content-left .entry-content .btn-fill{
+    margin-bottom: 30px;
+  }
+  .hero-content-left .entry-content {
+    margin-top: 0px !important;
+  }
+  .service-content {
+    padding: 30px 0;
+  }
+  .hero-content-left {
+    margin-top: 0px;
+  }
+  .service {
+    margin-top: 0px !important;
+  }
+  .footer-wrapper {
+    flex-direction: column;
+    gap: 30px;
+  }
+ }
+
+
+ @media only screen and (max-width: 767px) {
+   .container {
+     padding: 0 20px;
+    }
+    .section-space {
+      padding-top: 30px;
+      padding-bottom: 30px;
+    }
+    h1 {
+      font-size: 45px;
+      line-height: 56px;
+    }
+    h2 {
+      font-size: 35px;
+      line-height: 52px;
+    }
+  .hero-content-img::after {
+    left: 0px;
+  }
+  .hero-content-img::before {
+    right: 0px;
+  }
+  .hero-content {
+    margin-top: -30px;
+  }
+  .company-wrapper {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}
+@media only screen and (max-width: 567px) {
+.hero-content-img::after {
+  display: none;
+}
+.hero-content-img::before {
+  display: none;
+}
+.products-item {
+  justify-content: center;
+}
+}
+
+ @media only screen and (min-width: 767px) {
+    .container {
+    /* max-width: 768px; */
+  }
+ }
+ @media only screen and (min-width: 1024px) {
+    .container {
+    max-width: 1024;
+    padding: 0 20px;
+  }
+ }
+  @media only screen and (min-width: 1280px) {
+      .container {
+    max-width: 1280px;
+    padding: 0 20px;
+  }
+  }
